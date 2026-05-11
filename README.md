@@ -468,7 +468,6 @@ BUKTI PEMBAYARAN
 
 <!-- NAV -->
 <div class="card" style="border:1px solid #ffd700;">
-        <h3 style="color:#ffd700;">📢 PENGUMUMAN</h3>
 <div class="bottom-nav">
 <button onclick="showGames()">
 🏠 Home
