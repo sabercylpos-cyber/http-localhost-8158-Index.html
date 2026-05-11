@@ -1064,7 +1064,6 @@ window.showGames=function(){
   if (data) {
     document.getElementById("content").innerHTML = `
       <div class="card" style="border:1px solid #ffd700;">
-        <h3 style="color:#ffd700;">📢 PENGUMUMAN</h3>
         <p style="margin-top:10px;">${data.text}</p>
         <small style="color:#aaa;">oleh ${data.from}</small>
       </div>
@@ -1513,7 +1512,6 @@ window.showGames = function(){
     if(data){
       announceHTML = `
         <div class="card" style="border:1px solid #ffd700;">
-          <h3 style="color:#ffd700;">📢 PENGUMUMAN</h3>
           <p>${data.text}</p>
           <small style="color:#aaa;">oleh ${data.from}</small>
         </div>
