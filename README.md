@@ -522,7 +522,7 @@ appId:"1:131957412270:web:5d0568eee3471ecdde783f"
 const app=initializeApp(firebaseConfig);
 const db=getDatabase(app);
 
-const ADMINS=["rohman","admin"];
+const ADMINS=["ㅤㅤ⠀ㅤ"];
 
 let username="";
 let poin=0;
